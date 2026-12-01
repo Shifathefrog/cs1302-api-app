@@ -8,6 +8,9 @@ module cs1302uga.api {
     requires transitive javafx.fxml;
     requires transitive javafx.web;
     requires transitive com.google.gson;
+
     opens cs1302.api;
     opens cs1302.api.example;
+
+    opens cs1302.api.model.trials to com.google.gson;
 } // module

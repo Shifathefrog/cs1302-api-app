@@ -9,13 +9,7 @@ Markdown is transformed into nice-looking HTML.
 
 ### Authored Assets
 
-* Example 1 Asset Name
-  - `resources/path/to/file`
-  - Your Name. Year.
-
-* Example 2 Asset Name
-  - `resources/path/to/file`
-  - Your Name. Year.
+No Authored Assets were used.
 
 ### Assets Authored by Others
 
@@ -24,13 +18,7 @@ Markdown is transformed into nice-looking HTML.
 > instead of leaving the license information blank.
 
 * Example 1 Asset Name
-  - `resources/path/to/file`
-  - Author. Year.
-  - URL
-  - License
-
-* Example 2 Asset Name
-  - `resources/path/to/file`
-  - Author. Year.
-  - URL
-  - License
+  - `resources/readme-banner.png'
+  - Included with starter code
+  - https://github.com/cs1302uga/cs1302-api-app
+  - CC BY-NC-ND 4.0

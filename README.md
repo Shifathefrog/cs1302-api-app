@@ -21,6 +21,7 @@ submission instructions.
 Maven supplies JavaFX 25.0.5 and Gson 2.15.0. Check your environment with
 `java -version` and `mvn -version`.
 
+
 ## Run the Starter Application
 
 From your private project checkout:

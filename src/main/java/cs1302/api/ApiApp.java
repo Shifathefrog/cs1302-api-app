@@ -56,6 +56,7 @@ public class ApiApp extends Application {
 );
         TextField searchField = new TextField();
         searchField.setPromptText("Enter a condition or drug");
+        searchField.setOnAction(e -> searchButton.fire());
 
         Button searchButton = new Button("Search");
 

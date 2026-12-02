@@ -13,4 +13,5 @@ module cs1302uga.api {
     opens cs1302.api.example;
 
     opens cs1302.api.model.trials to com.google.gson;
+    opens cs1302.api.model.fda to com.google.gson;
 } // module

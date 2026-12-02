@@ -6,6 +6,9 @@ import com.google.gson.GsonBuilder;
 import cs1302.api.api.ClinicalTrialsClient;
 import cs1302.api.model.trials.TrialResponse;
 
+/**
+ * Tests ClinicalTrials ApI.
+ */
 public class ClinicalTrialsTest {
 
     private static final Gson GSON =

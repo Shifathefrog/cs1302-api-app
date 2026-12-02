@@ -8,6 +8,9 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 
+/**
+ * Communicates with the OpenFDA API.
+ */
 public class OpenFDAClient {
 
     private static final String ENDPOINT =
@@ -19,10 +22,21 @@ public class OpenFDAClient {
             .followRedirects(HttpClient.Redirect.NORMAL)
             .build();
 
+    /**
+     * Constructs an OpenFDAClient.
+     */
     public OpenFDAClient() {
 
     }
 
+    /**
+     * Searches OpenFDA using a drug name.
+     *
+     * @param drug search term
+     * @return JSON response
+     * @throws IOException if an I/O error occurs
+     * @throws InterruptedException if interrupted
+     */
     public static String search(String drug)
             throws IOException, InterruptedException {
 

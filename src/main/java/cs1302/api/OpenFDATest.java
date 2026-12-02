@@ -6,6 +6,9 @@ import com.google.gson.GsonBuilder;
 import cs1302.api.api.OpenFDAClient;
 import cs1302.api.model.fda.FDAResponse;
 
+/**
+ * Tests OpenFDA API functionality.
+ */
 public class OpenFDATest {
 
     private static final Gson GSON =

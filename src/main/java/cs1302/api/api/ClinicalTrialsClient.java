@@ -8,6 +8,9 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 
+/**
+ * Communicates with the ClinicalTrials API.
+ */
 public class ClinicalTrialsClient {
 
     private static final String ENDPOINT =
@@ -19,10 +22,21 @@ public class ClinicalTrialsClient {
             .followRedirects(HttpClient.Redirect.NORMAL)
             .build();
 
+    /**
+     * Constructs a ClinicalTrialsClient.
+     */
     public ClinicalTrialsClient() {
 
     }
 
+    /**
+     * Searches the ClinicalTrials API.
+     *
+     * @param condition search term
+     * @return JSON response
+     * @throws IOException if an I/O error occurs
+     * @throws InterrruptedException if interrupted
+     */
     public static String search(String condition)
             throws IOException, InterruptedException {
 
